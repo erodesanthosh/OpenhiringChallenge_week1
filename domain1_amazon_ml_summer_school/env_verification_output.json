@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-12-29T04:22:53.568137+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.14",
+  "python_executable": "C:\\Users\\sivak\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+  "git_version": "git version 2.53.0.windows.1",
+  "jupyter_cli": "NOT INSTALLED (IPython available)",
+  "required_packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "IPython": "8.39.0"
+  },
+  "optional_packages": {
+    "jupyter": "NOT INSTALLED",
+    "matplotlib": "NOT INSTALLED",
+    "sklearn": "NOT INSTALLED"
+  }
+}
