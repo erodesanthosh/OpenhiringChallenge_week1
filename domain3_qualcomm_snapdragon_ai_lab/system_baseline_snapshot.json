@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-29T04:29:11.946469+00:00",
+  "timestamp_utc": "2026-12-29T04:30:08.502890+00:00",
   "os_name": "Windows",
   "os_release": "11",
   "os_version": "10.0.26300",
@@ -8,7 +8,7 @@
   "logical_cpu_cores": 4,
   "physical_cpu_cores": 2,
   "ram_total_gb": 7.79,
-  "ram_available_gb": 0.7,
+  "ram_available_gb": 0.83,
   "workspace_drive_anchor": "D:\\",
   "disk_total_gb": 158.94,
   "disk_free_gb": 98.31
